@@ -1,0 +1,18 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laundry Order Tracker</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Laundry Order Tracker</h1><p>FreshFold Laundry — every bag and bundle from drop-off to pickup: service, weight, due time, payment, and what is ready on the shelf.</p></div>
+<div class="actions"><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Active orders</span><strong id="statActive">–</strong></div>
+<div class="card"><span>Ready for pickup</span><strong id="statReady">–</strong></div>
+<div class="card"><span>Overdue</span><strong id="statOverdue">–</strong></div>
+<div class="card"><span>Unpaid balance</span><strong id="statUnpaid">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search customer, order ID, or service…"></section>
+<main>
+<section class="panel"><h2>Orders in the shop</h2><p class="meta" id="listMeta"></p><div id="list"></div></section>
+<section><aside class="panel"><h2 id="detailTitle">Order detail</h2><div id="detail"></div><p id="note" class="note"></p></aside>
+<aside class="panel"><h2>How to use it</h2><p class="meta">Pick an order to see its price breakdown and stage. Move it along as work happens — Received, In wash, Ironing, Ready, Picked up. Orders past their due time are flagged "Overdue", and the unpaid balance always shows what is still owed at the counter.</p></aside></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
